@@ -1,0 +1,14 @@
+﻿global using CMSlib.ConsoleModule;
+global using CMSlib.Extensions;
+global using CMSlib.Tables;
+global using System.Linq;
+global using System;
+global using System.IO;
+global using System.Threading.Tasks;
+global using System.Runtime.InteropServices;
+global using System.Text;
+global using CMSlib.ConsoleModule.InputStates;
+global using Microsoft.Extensions.Logging;
+global using System.Collections.Generic;
+global using System.Threading;
+global using System.Diagnostics;
